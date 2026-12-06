@@ -1,0 +1,172 @@
+
+.background{
+    -fx-background-color: #e1eafa;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #5d7697, #4a6480);
+    -fx-text-fill: white;
+    -fx-padding: 10 20;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 0, 1);
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom, #6e88a4, #5d7697);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 6, 0, 0, 2);
+}
+
+.button:pressed {
+    -fx-background-color: #4a6480;
+    -fx-effect: none;
+}
+
+.starting-button {
+    -fx-background-color: linear-gradient(to bottom, #9966fc, #7e3efc);
+    -fx-padding: 10 20;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 0, 1);
+}
+
+.starting-button:hover{
+    -fx-background-color: linear-gradient(to bottom, #d3bffc, #9966fc);
+}
+
+.card-button {
+    -fx-background-color: #7e3efc;
+    -fx-wrap-text: true;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+
+.card-button:hover {
+    -fx-background-color: #d3bffc;
+}
+
+.glow-effect {
+    -fx-effect: dropshadow(gaussian, #93d1fd, 15, 0.5, 0, 0);
+}
+
+.shadow-effect{
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 2);
+}
+
+.pane {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 15, 0.2, 0, 4);
+    -fx-padding: 15;
+}
+
+.text-field {
+    -fx-border-color: #aabbd2;
+    -fx-border-width: 1;
+    -fx-padding: 5;
+    -fx-background-radius: 3;
+}
+
+/* ListView */
+.list-view {
+    -fx-border-color: #fafafa;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+    -fx-background-color: #c6d7ea;
+}
+
+/* Label  */
+.label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+}
+
+.form-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+}
+
+.combo-box{
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #e5edfd;
+    -fx-padding: 5;
+}
+
+/* chat View */
+.self-message {
+    -fx-background-color: #d4f8e8; /* green background */
+    -fx-text-fill: #2a5934;
+    -fx-padding: 10px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-alignment: center-right; /* right */
+}
+
+.other-message {
+    -fx-background-color: #dbe8ff; /* blue background */
+    -fx-text-fill: #3a4b6d;
+    -fx-padding: 10px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-alignment: center-left; /* left */
+}
+
+.tooltip {
+    -fx-font-size: 14px!important;
+    -fx-font-weight: bold;
+    -fx-background-color: #fdfdfd!important;
+    -fx-padding: 5px!important;
+    -fx-text-fill: #9966fc!important;
+    -fx-border-radius: 5px!important;
+    -fx-background-radius: 5px!important;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 5, 0.5, 0, 0)!important;
+    -fx-border-color: #aabbd2!important;
+    -fx-border-width: 5!important;
+    -fx-background-insets: 2!important;
+}
+
+.popup{
+    -fx-background-color: rgb(225, 234, 250);
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-alignment: center;
+}
+
+.energy-marker{
+    -fx-border-width: 2;
+    -fx-background-color: #ffa25f;
+    -fx-border-color: #ef3c24;
+    -fx-pointer-events: none;
+    -fx-effect: dropshadow(gaussian, #fddf93, 15, 0.2, 0, 0);
+}
+
+.win{
+    -fx-font-size: 28;
+    -fx-font-weight: bold;
+    -fx-text-fill: linear-gradient(to bottom, #5d7697, #3c4c6e);
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(119, 152, 152, 0.5), 10, 0, 0, 2);
+}
+
+.notification{
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-background-color: #ecf3fd;
+    -fx-padding: 10px;
+    -fx-text-fill: linear-gradient(to bottom, #9966fc, #7e3efc);
+    -fx-border-radius: 7px;
+    -fx-background-radius: 5px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 5, 0.5, 0, 0);
+    -fx-border-color: #aabbd2;
+    -fx-border-width: 5;
+    -fx-background-insets: 2;
+}
+
